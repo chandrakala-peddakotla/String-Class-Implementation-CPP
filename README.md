@@ -1,6 +1,6 @@
 # Custom String Class Implementation in Modern C++
 
-📌## Overview
+## 📌Overview
 
 This project implements a user-defined `String` class in C++ using a dynamically allocated character array without using the standard `std::string` class.
 
